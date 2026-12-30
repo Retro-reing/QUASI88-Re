@@ -6,6 +6,8 @@ Android 向けの **2画面 / 1画面対応 NEC PC-8801 エミュレータ**（�
 Clean, 100% permissive-licensed dual-screen / single-screen NEC PC-8801 emulator for Android.  
 面向 Android 的纯净 100% 宽松许可双屏 / 单屏 NEC PC-8801 模拟器。
 
+[![Support on Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20Retro--reing-ff5c9a?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/retro_reing)
+
 **Version**: `1.0.0` | **Package**: `com.quasi88re.clean` (`arm64-v8a` / `minSdk 28` / `targetSdk 36`) | **Developer**: **Retro-reing** — <retro@nextwired.com>  
 **姉妹プロジェクト (Retro-reing Clean Series)**: [**NP2 KAI | Re** (PC-9801 / PC-9821)](https://github.com/Retro-reing/NP2-KAI-Re) | [**X68K | Re** (Sharp X68000)](https://github.com/Retro-reing/X68K-Re)
 
