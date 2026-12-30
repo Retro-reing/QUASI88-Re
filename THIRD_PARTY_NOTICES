@@ -1,0 +1,96 @@
+===============================================================================
+QUASI88 | Re — THIRD_PARTY_NOTICES
+===============================================================================
+Copyright (c) 2026 Retro-reing <retro@nextwired.com>
+
+This build is constructed exclusively from permissive-licensed components
+(BSD-3-Clause, Apache 2.0, and SIL Open Font License 1.1).
+NO GPL, LGPL, MAME/XMAME sound drivers, FMGen, icooon-mono, or
+non-commercial-only source code is included or linked.
+
+NOTE: NEC PC-8801 ROMs (N88.ROM, N88_0..3.ROM, N88N.ROM, DISK.ROM, FONT.ROM,
+KANJI1.ROM, KANJI2.ROM, 2608_*.wav) and disk images are NOT bundled.
+Users must supply their own lawfully obtained ROM and media images via SAF.
+
+-------------------------------------------------------------------------------
+1. Original Android Frontend, Shaders, Audio DSP, ymfm Bridge & Headless OSD
+-------------------------------------------------------------------------------
+Components:
+  - android/app/src/main/java/com/quasi88re/clean/*
+  - android/app/src/main/cpp/{AndroidCore,AndroidOsd,android_fileop,
+      Quasi88YmfmSound,AndroidDraw,AndroidSound,GLRenderer,Shaders,jni_bridge}.*
+  - tools/{generate_pc88_bizud_font.py,gen_pc88_icons.py}
+Copyright (c) 2026 Retro-reing <retro@nextwired.com>
+Dual-screen UI, OpenGL ES 3.0 shaders (10 filters), 48kHz lock-free SPSC
+AAudio output with Warm Analog LPF / Mono speaker voicing / DRC / DC blocker,
+soft-knee clipper, 128-sample fade-in, FF 2.0x stabilization, ymfm OPN/OPNA
+sound driver bridge with PC-88 BEEP/CMD SING and individual YM2608 WAV rhythm
+loader, per-title state save & automatic disk/tape configuration restore
+system, and headless POSIX/Android OSD.
+
+-------------------------------------------------------------------------------
+2. QUASI88 0.7.4 PC-8801 Emulator Core (BSD-3-Clause)
+-------------------------------------------------------------------------------
+Upstream: https://github.com/bubio/QUASI88
+Original Author: Copyright (c) 1998-2026 Showzoh Fukunaga (S. Fukunaga)
+Modernized Fork: Copyright (c) 2026 Bubio
+License: BSD-3-Clause
+
+EXCLUDED / PHYSICALLY DELETED components:
+  - src/snddrv/xmame/* (101 files — MAME/XMAME sound drivers)
+  - src/snddrv/xmame-old/* (95 files — legacy MAME/XMAME sound drivers)
+  - src/snddrv/fmgen/* (15 files — FMGen by cisc)
+  - src/misc/* (icooon-mono.txt, shinonome.txt)
+  - src/ui/* (50 files — includes icooon-mono-derived toolbar icons)
+  - src/tk/* (29 files — Q8TK desktop GUI)
+  - src/icon.c
+  - src/pc88/font.c (built-in font bitmap array — replaced by BIZ UDGothic)
+  - src/sysdepend/{gtk3,sdl,sdl2,x11,classic,mini}/*
+  - src/osdepend/{win,classic,dummy}/*
+  - src/screen/{menu-screen,snapshot,screen-snapshot,screen-8bpp,screen-16bpp}.*
+  - src/mon/*, obsolete/*, visualc/*, doc/*, desktop configs/assets
+
+BSD-3-Clause License:
+  Redistribution and use in source and binary forms, with or without
+  modification, are permitted provided that the following conditions are met:
+  1. Redistributions of source code must retain the copyright notice, this
+     list of conditions and the following disclaimer.
+  2. Redistributions in binary form must reproduce the copyright notice, this
+     list of conditions and the following disclaimer in the documentation
+     and/or other materials provided with the distribution.
+  3. Neither the name of the copyright holder nor the names of its contributors
+     may be used to endorse or promote products derived from this software
+     without specific prior written permission.
+  THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY AND
+  FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED.
+
+-------------------------------------------------------------------------------
+3. ymfm — Yamaha FM Sound Core (YM2203 / YM2608 / SSG / ADPCM, BSD-3-Clause)
+-------------------------------------------------------------------------------
+Copyright (c) 2021 Aaron Giles
+License: BSD-3-Clause (3rdparty/ymfm/LICENSE)
+Included files only:
+  - ymfm.h, ymfm_fm.h, ymfm_fm.ipp
+  - ymfm_opn.h, ymfm_opn.cpp
+  - ymfm_ssg.h, ymfm_ssg.cpp
+  - ymfm_adpcm.h, ymfm_adpcm.cpp
+
+-------------------------------------------------------------------------------
+4. AndroidX Libraries (Apache License 2.0)
+-------------------------------------------------------------------------------
+  - androidx.core:core-ktx:1.13.1
+  - androidx.appcompat:appcompat:1.7.0
+  - androidx.documentfile:documentfile:1.0.0
+Copyright (C) The Android Open Source Project
+License: Apache License 2.0
+
+-------------------------------------------------------------------------------
+5. BIZ UDGothic Font (SIL Open Font License 1.1)
+-------------------------------------------------------------------------------
+Copyright 2022 The BIZ UDGothic Project Authors
+License: SIL Open Font License 1.1 (assets/fonts/BIZUDGothic_OFL.txt)
+assets/fonts/pc88_bizud_font.zbin is a zlib-compressed masked ANK 8x8 and
+JIS Level 1/2 16x16 bitmap overlay rasterized from BIZ UDGothic Regular.
+Used by default when real FONT.ROM / KANJI1.ROM / KANJI2.ROM are not loaded,
+and live-toggleable against user-supplied real PC-88 font ROMs.

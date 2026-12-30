@@ -1,0 +1,69 @@
+# Android / Gradle build artifacts
+local.properties
+.gradle/
+.kotlin/
+.cxx/
+build/
+**/build/
+app/build/
+captures/
+.externalNativeBuild/
+
+# IDE files
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# Signing keys & credentials (NEVER commit!)
+*.jks
+*.keystore
+*.p12
+*.pfx
+keystore.properties
+google-services.json
+
+# Built packages
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# User ROMs, BIOS, WAVs, disk/tape images, savestates
+*.rom
+*.ROM
+*.bin
+*.BIN
+*.wav
+*.WAV
+*.d88
+*.D88
+*.88d
+*.88D
+*.d77
+*.D77
+*.2d
+*.2D
+*.t88
+*.T88
+*.cmt
+*.CMT
+*.q88
+*.Q88
+*.q88.meta
+*.meta
+
+# Keep bundled SIL OFL 1.1 bitmap overlay asset
+!android/app/src/main/assets/fonts/pc88_bizud_font.zbin
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Logs & OS junk
+crash_log.txt
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini

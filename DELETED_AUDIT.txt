@@ -1,0 +1,39 @@
+﻿[DIR]  src\snddrv\xmame (101 files)
+[DIR]  src\snddrv\xmame-old (95 files)
+[DIR]  src\snddrv\fmgen (15 files)
+[DIR]  src\misc (2 files)
+[DIR]  src\ui (50 files)
+[DIR]  src\tk (29 files)
+[FILE] src\icon.c
+[FILE] src\pc88\font.c
+[DIR]  src\sysdepend\gtk3 (7 files)
+[DIR]  src\sysdepend\sdl (6 files)
+[DIR]  src\sysdepend\sdl2 (10 files)
+[DIR]  src\sysdepend\x11 (8 files)
+[DIR]  src\sysdepend\classic (8 files)
+[DIR]  src\sysdepend\mini (7 files)
+[DIR]  src\osdepend\win (4 files)
+[DIR]  src\osdepend\classic (2 files)
+[DIR]  src\osdepend\dummy (2 files)
+[FILE] src\screen\menu-screen.c
+[FILE] src\screen\menu-screen.h
+[FILE] src\screen\screen-snapshot.c
+[FILE] src\screen\snapshot.c
+[FILE] src\screen\snapshot.h
+[FILE] src\screen\screen-8bpp.c
+[FILE] src\screen\screen-16bpp.c
+[DIR]  src\mon (10 files)
+[DIR]  obsolete (7 files)
+[DIR]  visualc (6 files)
+[DIR]  doc (9 files)
+[DIR]  .github (5 files)
+[DIR]  .vscode (2 files)
+[FILE] AppIcon.png
+[FILE] appicon_linux.png
+[FILE] Info.plist.in
+[FILE] quasi88.desktop
+[FILE] quasi88.rc
+[FILE] keyconf.rc
+[FILE] touchkey.rc
+[FILE] CMakeLists.txt
+[FILE] Makefile

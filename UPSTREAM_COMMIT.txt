@@ -1,0 +1,4 @@
+﻿repo: https://github.com/bubio/QUASI88.git
+commit: ed9adad1adbbe13532c7de3444e36f7928767f60
+version: 0.7.4
+

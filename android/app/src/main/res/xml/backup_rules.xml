@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <include domain="sharedpref" path="np2kai_prefs.xml" />
+    <include domain="file" path="roms/" />
+    <include domain="external" path="roms/" />
+    <include domain="external" path="snapshots/" />
+</full-backup-content>
